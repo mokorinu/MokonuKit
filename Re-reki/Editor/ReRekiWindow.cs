@@ -18,7 +18,7 @@ namespace MokonuKit.ReReki
 {
     public sealed class ReRekiWindow : EditorWindow
     {
-        internal const string Version = "0.1.0";
+        internal const string Version = "0.1.1";
         const string StoreUrl = "https://mokonu.booth.pm/";
         const int DefaultMask = (1 << (int)Source.Package) | (1 << (int)Source.Vcc);
         static string FilterKey => "MokonuKit.ReReki.Sources." + Application.dataPath;
