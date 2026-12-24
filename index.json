@@ -4,11 +4,55 @@
   "author": "もこぬストア",
   "url": "https://mokorinu.github.io/MokonuKit/index.json",
   "packages": {
+    "mokonu.re-reki": {
+      "versions": {
+        "0.1.0": {
+          "name": "mokonu.re-reki",
+          "displayName": "MokonuKit - Re-reki",
+          "version": "0.1.0",
+          "unity": "2022.3",
+          "description": "UnityPackage、VCC、UPM、ファイルの追加履歴を一覧表示し、クリックでインポート先を開くUnityエディター拡張です。",
+          "author": {
+            "name": "もこぬストア",
+            "url": "https://mokonu.booth.pm/"
+          },
+          "vpmDependencies": {},
+          "legacyPackages": [
+            "io.github.mokoreene.re-reki"
+          ],
+          "legacyFolders": {
+            "Assets\\MokonuKit\\Re-reki": ""
+          },
+          "url": "https://mokorinu.github.io/MokonuKit/mokonu.re-reki-0.1.0.zip",
+          "zipSHA256": "ba2fd5deff8168bf90e1e6200aab6099626e3f86b2ee81b5cbe3c6dbf414303d"
+        },
+        "0.1.1": {
+          "name": "mokonu.re-reki",
+          "displayName": "MokonuKit - Re-reki",
+          "version": "0.1.1",
+          "unity": "2022.3",
+          "description": "UnityPackage、VCC、UPM、ファイルの追加履歴を一覧表示し、クリックでインポート先を開くUnityエディター拡張です。",
+          "author": {
+            "name": "もこぬストア",
+            "url": "https://mokonu.booth.pm/"
+          },
+          "vpmDependencies": {},
+          "legacyPackages": [
+            "io.github.mokoreene.re-reki"
+          ],
+          "legacyFolders": {
+            "Assets\\MokonuKit\\Re-reki": ""
+          },
+          "url": "https://mokorinu.github.io/MokonuKit/mokonu.re-reki-0.1.1.zip",
+          "zipSHA256": "cf8d3b3a314f9e9e1b3f6ecb8a9fc7a103e4aa05572b291f7dc5d0ab2c7d4d14"
+        }
+      }
+    },
     "io.github.mokoreene.re-reki": {
       "versions": {
         "0.1.0": {
           "name": "io.github.mokoreene.re-reki",
-          "displayName": "Re-reki",
+          "displayName": "Re-reki（旧ID・復元用）",
           "version": "0.1.0",
           "unity": "2022.3",
           "description": "UnityPackage、VCC、UPM、ファイルの追加履歴を一覧表示し、クリックでインポート先を開くUnityエディター拡張です。",
@@ -21,11 +65,14 @@
             "Assets\\MokonuKit\\Re-reki": ""
           },
           "url": "https://mokorinu.github.io/MokonuKit/io.github.mokoreene.re-reki-0.1.0.zip",
-          "zipSHA256": "3e90c720b9a9b80d2ab21f82602ce6809beea4e1f3559fa3be443faf3107d9d3"
+          "zipSHA256": "3e90c720b9a9b80d2ab21f82602ce6809beea4e1f3559fa3be443faf3107d9d3",
+          "vrc-get": {
+            "yanked": "MokonuKit - Re-reki (mokonu.re-reki) に移行してください。"
+          }
         },
         "0.1.1": {
           "name": "io.github.mokoreene.re-reki",
-          "displayName": "Re-reki",
+          "displayName": "Re-reki（旧ID・復元用）",
           "version": "0.1.1",
           "unity": "2022.3",
           "description": "UnityPackage、VCC、UPM、ファイルの追加履歴を一覧表示し、クリックでインポート先を開くUnityエディター拡張です。",
@@ -38,7 +85,10 @@
             "Assets\\MokonuKit\\Re-reki": ""
           },
           "url": "https://mokorinu.github.io/MokonuKit/io.github.mokoreene.re-reki-0.1.1.zip",
-          "zipSHA256": "714d83d14ac7f989ae2f406bff34f0e638d8bd7b2fd726209f593cfa798bd5ac"
+          "zipSHA256": "714d83d14ac7f989ae2f406bff34f0e638d8bd7b2fd726209f593cfa798bd5ac",
+          "vrc-get": {
+            "yanked": "MokonuKit - Re-reki (mokonu.re-reki) に移行してください。"
+          }
         }
       }
     }
