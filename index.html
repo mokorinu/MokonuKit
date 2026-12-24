@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MokonuKit | もこぬストア</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#10181c;color:#f0faf9;font:16px/1.8 system-ui,sans-serif}
+  main{width:min(90%,600px);margin:10vh auto 4rem}
+  a{color:#80e5dd;text-underline-offset:.22em}
+  header,footer{display:flex;justify-content:space-between;align-items:center;gap:1em}
+  header{font-weight:700;letter-spacing:.02em}
+  header a,footer a{text-decoration:none}
+  section{margin:1.5rem 0;border-block:1px solid #33484e;padding:2rem 0}
+  h1{font-size:clamp(42px,10vw,64px);line-height:1.2;margin:0;letter-spacing:-.04em}
+  small,footer{font-size:.9rem;color:#b0c3c8}
+  .install{display:inline-block;background:#6be5da;color:#0b2528;font-weight:700;padding:.7rem 1.6rem;border-radius:8px;text-decoration:none;margin:.6em 0}
+  .install:hover{background:#a6f6ec}
+  code{display:block;overflow-wrap:anywhere;user-select:all;color:#b1eeea;background:#1b292e;padding:.6em 1em;border-radius:6px;font-size:.92rem}
+  p{margin:1.15em 0}
+  aside{font-size:.9rem;color:#c4d3d6}
+</style>
+<main>
+  <header><span>MokonuKit</span><a href="https://github.com/mokorinu/MokonuKit">GitHub ↗</a></header>
+  <section>
+    <h1>Re-reki</h1>
+    <small>Unity 2022.3　/　VRChat Creator Companion</small>
+    <p>最近インポートしたアセットを、名前や日付から探せます。履歴をクリックすると、Unity の Project ウィンドウでそのフォルダが開きます。</p>
+    <a class="install" href="vcc://vpm/addRepo?url=https%3A%2F%2Fmokorinu.github.io%2FMokonuKit%2Findex.json">MokonuKit を VCC に追加</a>
+    <p>登録後、対象のプロジェクトの <b>Manage Project</b> で <b>Re-reki</b> の「＋」を押します。Unity の <b>Tools → もこぬキット → Re-reki</b> から開けます。</p>
+    <aside>Assets 版から移行すると、旧フォルダ Assets/MokonuKit/Re-reki が削除されます。独自の変更がある場合は先に退避してください。</aside>
+    <p>手動で登録する場合は、次の URL をリポジトリの追加画面に貼り付けてください。</p>
+    <code>https://mokorinu.github.io/MokonuKit/index.json</code>
+  </section>
+  <footer><a href="https://mokonu.booth.pm/">© もこぬストア</a><a href="index.json">index.json</a></footer>
+</main>
+</html>
