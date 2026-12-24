@@ -1,6 +1,6 @@
 {
-  "name": "io.github.mokoreene.re-reki",
-  "displayName": "Re-reki",
+  "name": "mokonu.re-reki",
+  "displayName": "MokonuKit - Re-reki",
   "version": "0.1.1",
   "unity": "2022.3",
   "description": "UnityPackage、VCC、UPM、ファイルの追加履歴を一覧表示し、クリックでインポート先を開くUnityエディター拡張です。",
@@ -9,6 +9,9 @@
     "url": "https://mokonu.booth.pm/"
   },
   "vpmDependencies": {},
+  "legacyPackages": [
+    "io.github.mokoreene.re-reki"
+  ],
   "legacyFolders": {
     "Assets\\MokonuKit\\Re-reki": ""
   }

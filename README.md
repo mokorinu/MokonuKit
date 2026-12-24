@@ -14,7 +14,7 @@ Unity 2022.3 の **Tools → もこぬキット → Re-reki** からインポー
 
 1. [MokonuKit の配布ページ](https://mokorinu.github.io/MokonuKit/) で **MokonuKit を VCC に追加** を押します。
 2. VCC で登録内容を確認し、**I Understand, Add Repository** を押します。
-3. 対象のプロジェクトの **Manage Project** で **Re-reki** を検索し、右端の「＋」を押します。
+3. 対象のプロジェクトの **Manage Project** で `MokonuKit` を検索し、**MokonuKit - Re-reki** の「＋」を押します。
 
 手動で登録する場合は **Settings → Packages → Add Repository** に次の URL を貼り付けてください。
 
@@ -22,10 +22,13 @@ Unity 2022.3 の **Tools → もこぬキット → Re-reki** からインポー
 https://mokorinu.github.io/MokonuKit/index.json
 ```
 
-**Assets 版からの移行**では、VPM が旧フォルダ `Assets/MokonuKit/Re-reki` を削除します。
-独自の変更は事前に退避してください。履歴はプロジェクトの `UserSettings/MokonuKit/Re-reki.asset` に保存されます。
+### 旧版からの移行
+
+パッケージ ID は `mokonu.re-reki` です。以前の **Re-reki** を導入済みの場合も、一度だけ **MokonuKit - Re-reki** を「＋」で追加してください。以降は通常の更新ボタンが使えます。
+
+追加すると旧 ID のパッケージや、Assets 版の `Assets/MokonuKit/Re-reki` が削除されます。独自の変更は先に退避してください。履歴は `UserSettings/MokonuKit/Re-reki.asset` に残ります。
 
 ### 開発用のローカル導入
 
 VCC の [User Packages](https://vcc.docs.vrchat.com/vpm/packages/#user-packages) の設定で、[package.json](./Re-reki/package.json) が入っている **Re-reki** フォルダを追加します。
-対象プロジェクトの **Manage Project** で **Re-reki** をインストールしてください。
+対象プロジェクトの **Manage Project** で **MokonuKit - Re-reki** をインストールしてください。
