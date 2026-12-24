@@ -1,0 +1,7 @@
+{
+    "name": "MokonuKit.ReReki.Editor",
+    "rootNamespace": "MokonuKit.ReReki",
+    "references": [],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": false
+}
