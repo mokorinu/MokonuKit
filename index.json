@@ -22,6 +22,23 @@
           },
           "url": "https://mokorinu.github.io/MokonuKit/io.github.mokoreene.re-reki-0.1.0.zip",
           "zipSHA256": "3e90c720b9a9b80d2ab21f82602ce6809beea4e1f3559fa3be443faf3107d9d3"
+        },
+        "0.1.1": {
+          "name": "io.github.mokoreene.re-reki",
+          "displayName": "Re-reki",
+          "version": "0.1.1",
+          "unity": "2022.3",
+          "description": "UnityPackage、VCC、UPM、ファイルの追加履歴を一覧表示し、クリックでインポート先を開くUnityエディター拡張です。",
+          "author": {
+            "name": "もこぬストア",
+            "url": "https://mokonu.booth.pm/"
+          },
+          "vpmDependencies": {},
+          "legacyFolders": {
+            "Assets\\MokonuKit\\Re-reki": ""
+          },
+          "url": "https://mokorinu.github.io/MokonuKit/io.github.mokoreene.re-reki-0.1.1.zip",
+          "zipSHA256": "714d83d14ac7f989ae2f406bff34f0e638d8bd7b2fd726209f593cfa798bd5ac"
         }
       }
     }
